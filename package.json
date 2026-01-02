@@ -1,0 +1,41 @@
+{
+  "name": "daily-work-status-reporter",
+  "version": "1.0.0",
+  "description": "Automated daily work status reporter that tracks activity and sends professional status emails",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "watch": "tsc -w",
+    "clean": "rm -rf dist",
+    "setup": "npm install && npm run build"
+  },
+  "keywords": [
+    "automation",
+    "status-reporter",
+    "productivity"
+  ],
+  "author": "Prem Prasad",
+  "license": "MIT",
+  "dependencies": {
+    "active-win": "^8.1.0",
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.13",
+    "node-schedule": "^2.1.1",
+    "simple-git": "^3.22.0",
+    "screenshot-desktop": "^1.15.0",
+    "winston": "^3.11.0",
+    "axios": "^1.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "@types/nodemailer": "^6.4.14",
+    "@types/node-schedule": "^2.1.5",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
+
+
+
